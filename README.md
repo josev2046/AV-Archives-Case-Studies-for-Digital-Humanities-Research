@@ -1,6 +1,10 @@
-### Casos de Estudio para la Investigación en Humanidades Digitales (Curso 2024-25) | Case Studies for Digital Humanities Research (Course 2024-25) @ Universidad Pablo de Olavide, Sevilla
+### Casos de Estudio para la Investigación en Humanidades Digitales | Case Studies for Digital Humanities Research @ Universidad Pablo de Olavide, Sevilla
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15056760.svg)](https://doi.org/10.5281/zenodo.15056760)
+![Ediciones / Editions](https://img.shields.io/badge/Ediciones_%2F_Editions-2024--25_%7C_2025--26_%7C_2026--27-blue)
+
+> **Nota sobre ediciones / Note on editions:** Este repositorio recoge el marco teórico, los casos de estudio y la bibliografía base del módulo, impartido y actualizado anualmente desde el curso **2024–25** (incluyendo las ediciones **2025–26** y **2026–27**).  
+> *This repository provides the baseline theoretical framework, case studies, and core bibliography for the module, taught and updated annually since the **2024–25** academic year (including the **2025–26** and **2026–27** editions).*
 
 https://github.com/user-attachments/assets/abaf9b58-cf04-43e1-97af-d730ed34bb4a
 
@@ -12,7 +16,7 @@ Desarrollo:
 
 El siglo XXI ha transformado fundamentalmente el panorama de la práctica archivística. Ya no somos meros custodios de artefactos tangibles, sino navegantes de un ecosistema de información complejo donde la verdad es disputada y la efimeridad digital reina. El papel tradicional del archivero, centrado en la preservación y el acceso, debe evolucionar para abarcar el análisis crítico, el compromiso ético y la contextualización matizada de los registros tanto analógicos como digitales. La proliferación de tecnologías digitales ha creado una paradoja: una abundancia de información junto con su fragilidad inherente. A diferencia de la degradación física de los medios analógicos, los registros digitales pueden desaparecer instantáneamente, ser alterados sin dejar rastro o ser manipulados deliberadamente para servir a agendas específicas. Esto presenta un desafío significativo para los archiveros encargados de preservar un registro histórico completo y preciso. Las publicaciones en redes sociales, las aplicaciones de mensajería efímera y el contenido web dinámico requieren estrategias innovadoras de captura y preservación. Los archiveros deben desarrollar métodos para archivar estas formas de comunicación transitorias manteniendo su integridad y contexto. Verificar la autenticidad de los registros digitales es crucial. La tecnología blockchain, las firmas digitales y el análisis de metadatos son herramientas emergentes para establecer la procedencia y combatir la manipulación.
 
-En particular, la huella digital de los grupos (y gobiernos) tecno-fascistas plantea un desafío único. Estos registros a menudo están diseñados intencionalmente para difundirse rápidamente y luego desaparecer, o meticulosamente seleccionados para presentar una realidad distorsionada. Este desafío se ve agravado por eventos recientes, como el despido de Colleen J. Shogan, la Archivista de los Estados Unidos, tras las disputas pasadas del presidente Trump con los Archivos Nacionales sobre documentos clasificados. Esto plantea serias preocupaciones sobre la posible politización de la conservación de registros, lo que agrava las dificultades para mantener un registro histórico preciso frente a la manipulación digital. Los archiveros deben desarrollar metodologías críticas para contextualizar y analizar estos registros, distinguiendo entre narrativas manipuladas y expresiones auténticas de disenso.
+En particular, la huella digital de los movimientos (y gobiernos) tecno-autoritarios plantea un desafío único. Estos registros a menudo están diseñados intencionalmente para difundirse rápidamente y luego desaparecer, o meticulosamente seleccionados para presentar una realidad distorsionada. Este desafío se ve agravado por eventos recientes, como el despido de Colleen J. Shogan, la Archivista de los Estados Unidos, tras las disputas pasadas del presidente Trump con los Archivos Nacionales sobre documentos clasificados. Esto plantea serias preocupaciones sobre la posible politización de la conservación de registros, lo que agrava las dificultades para mantener un registro histórico preciso frente a la manipulación digital. Los archiveros deben desarrollar metodologías críticas para contextualizar y analizar estos registros, distinguiendo entre narrativas manipuladas y expresiones auténticas de disenso.
 
 En una era de "noticias falsas" y narrativas manipuladas, los archiveros deben adoptar un enfoque crítico de la información. Esto implica proporcionar información contextual completa para todos los registros, incluidos los metadatos, la procedencia y los antecedentes históricos. Esto es crucial para permitir a los usuarios evaluar críticamente la información que encuentran. Desarrollar marcos para evaluar la fiabilidad y el sesgo de las fuentes de información, particularmente en el ámbito digital, también es esencial. Esto incluye comprender los algoritmos y las plataformas que dan forma a la difusión de información. Además, los archiveros deben navegar por las complejidades éticas de preservar y proporcionar acceso a materiales potencialmente dañinos o controvertidos. Esto requiere una consideración cuidadosa de la privacidad, la seguridad y el potencial de uso indebido.
 
@@ -72,6 +76,8 @@ Este módulo tiene como objetivo capacitar a los participantes para contribuir a
 
 ### Bibliografía y Recursos
 
+*Bibliografía base del módulo (mantenida y actualizada por edición académica):*
+
 #### Monografías y Guías Técnicas
 - **Jones, J., & Jancovic, M.** *The Future of Memory: A History of Lossless Video Format Standards* (estándares como JPEG 2000, FFV1, MXF y Matroska).
 - **Owens, T.** [*The Theory and Craft of Digital Preservation*](https://trevorowens.org/writings/theory-and-craft-of-digital-preservation/). Johns Hopkins University Press.
@@ -96,7 +102,7 @@ Este módulo tiene como objetivo capacitar a los participantes para contribuir a
 
 ---
 
-### Case Studies for Digital Humanities Research (Course 2024-25)
+### Case Studies for Digital Humanities Research
 
 **Abstract:**
 
@@ -110,7 +116,7 @@ The 21st century has fundamentally transformed the landscape of archival practic
 
 The proliferation of digital technologies has created a paradox: an abundance of information coupled with its inherent fragility. Unlike the physical degradation of analogue media, digital records can vanish instantaneously, be altered without trace, or be deliberately manipulated to serve specific agendas. This presents a significant challenge for archivists tasked with preserving a comprehensive and accurate historical record. Social media posts, ephemeral messaging apps, and dynamic web content require innovative capture and preservation strategies. Archivists must develop methods for archiving these transient forms of communication while maintaining their integrity and context. Verifying the authenticity of digital records is crucial. Blockchain technology, digital signatures, and metadata analysis are emerging tools for establishing provenance and combating manipulation.
 
-In particular, the digital footprint of techno-fascist groups (and governments) poses a unique challenge. These records are often intentionally designed to spread rapidly and then disappear, or meticulously curated to present a distorted reality. This challenge is further exacerbated by recent events, such as the dismissal of Colleen J. Shogan, the Archivist of the United States, following President Trump's past disputes with the National Archives over classified documents. This raises serious concerns about the potential politicisation of record-keeping, compounding the difficulties of maintaining an accurate historical record in the face of digital manipulation. Archivists must develop critical methodologies to contextualise and analyse these records, distinguishing between manipulated narratives and authentic expressions of dissent.
+In particular, the digital footprint of techno-authoritarian movements (and governments) poses a unique challenge. These records are often intentionally designed to spread rapidly and then disappear, or meticulously curated to present a distorted reality. This challenge is further exacerbated by recent events, such as the dismissal of Colleen J. Shogan, the Archivist of the United States, following President Trump's past disputes with the National Archives over classified documents. This raises serious concerns about the potential politicisation of record-keeping, compounding the difficulties of maintaining an accurate historical record in the face of digital manipulation. Archivists must develop critical methodologies to contextualise and analyse these records, distinguishing between manipulated narratives and authentic expressions of dissent.
 
 In an era of "fake news" and manipulated narratives, archivists must adopt a critical approach to information. This involves providing comprehensive contextual information for all records, including metadata, provenance, and historical background. This is crucial for enabling users to critically evaluate the information they encounter. Developing frameworks for evaluating the reliability and bias of information sources, particularly in the digital realm, is also essential. This includes understanding the algorithms and platforms that shape information dissemination. Furthermore, archivists must navigate the ethical complexities of preserving and providing access to potentially harmful or controversial materials. This requires careful consideration of privacy, security, and the potential for misuse.
 
@@ -174,6 +180,8 @@ Upon completion of this course, participants will be able to:
 This course aims to empower participants to contribute to the preservation and accessibility of our cultural heritage in the face of rapid technological change.
 
 ### Bibliography & Resources
+
+*Core module bibliography (maintained and updated across academic editions):*
 
 #### Monographs & Technical Guides
 - **Jones, J., & Jancovic, M.** *The Future of Memory: A History of Lossless Video Format Standards* (covering standards such as JPEG 2000, FFV1, MXF, and Matroska).
