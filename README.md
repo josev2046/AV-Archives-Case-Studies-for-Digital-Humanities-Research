@@ -1,13 +1,8 @@
 ### Casos de Estudio para la Investigación en Humanidades Digitales (Curso 2024-25) | Case Studies for Digital Humanities Research (Course 2024-25) @ Universidad Pablo de Olavide, Sevilla
 
-
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15056760.svg)](https://doi.org/10.5281/zenodo.15056760)
 
-
-
 https://github.com/user-attachments/assets/abaf9b58-cf04-43e1-97af-d730ed34bb4a
-
 
 Resumen:
 
@@ -23,11 +18,11 @@ En una era de "noticias falsas" y narrativas manipuladas, los archiveros deben a
 
 Los archiveros desempeñamos un papel vital en la conexión de las comunidades con su historia. Esto implica interactuar con colectivos sociales, individuos y organizaciones comunitarias para documentar y preservar sus historias. Esto requiere construir confianza y fomentar asociaciones colaborativas. Promover la alfabetización digital y las habilidades de pensamiento crítico entre los usuarios, capacitándolos para navegar por las complejidades del panorama de la información digital, es igualmente importante. Garantizar que los materiales de archivo sean accesibles para una amplia gama de usuarios, incluidos investigadores, educadores y el público en general, requiere desarrollar interfaces fáciles de usar y promover principios de acceso abierto.
 
---
+---
 
 ### Descripción y Justificación del Módulo
 
-Este módulo profundiza en los desafíos y oportunidades críticos presentados por la investigación en humanidades digitales, particularmente en el ámbito de la archivística audiovisual y la gestión de contenidos. Basándonos experiencia como documentalista y arquitecto de IBM especializado en la digitalización, preservación y explotación de archivos audiovisuales (incluidos proyectos notables con el archivo histórico de la BBC), exploraremos el panorama en evolución de la práctica archivística.
+Este módulo profundiza en los desafíos y oportunidades críticos presentados por la investigación en humanidades digitales, particularmente en el ámbito de la archivística audiovisual y la gestión de contenidos. Basándonos en nuestra experiencia como documentalista y arquitecto de IBM especializado en la digitalización, preservación y explotación de archivos audiovisuales (incluidos proyectos notables con el archivo histórico de la BBC), exploraremos el panorama en evolución de la práctica archivística.
 
 Mi experiencia se extiende a la participación activa en la investigación y el desarrollo de aplicaciones de Big Data/IA de IBM para el análisis de contenido audiovisual, así como al compromiso con comunidades archivísticas internacionales (miembro de FIAT/IFTA) centradas en el intercambio de conocimientos, el establecimiento de estándares y las mejores prácticas en la gestión de colecciones audiovisuales. La participación académica reciente incluye contribuciones a la Escuela de Periodismo de Cardiff en Gales.
 
@@ -37,45 +32,69 @@ Una premisa fundamental de mi trabajo es la de implementar procesos sólidos par
 
 Este módulo cubrirá las siguientes áreas clave:
 
-* **Gestión de Contenido Audiovisual: Antes y Después de la Digitalización:** Examinaremos la transformación de la gestión de contenido audiovisual, centrándonos en el almacenamiento, el acceso y el desarrollo de herramientas para el análisis de contenido.
-* **Fundamentos de la Digitalización:** Exploración de los objetivos principales de la digitalización:
-    * **Almacenamiento:** Abordar los desafíos de preservar colecciones vastas y crecientes permitiendo un almacenamiento digital eficiente.
-    * **Preservación:** Aprovechar las tecnologías digitales para proteger los medios vulnerables y obsoletos.
-    * **Acceso:** Mejorar la accesibilidad a través de plataformas digitales, facilitando el acceso simultáneo para diversos grupos de usuarios.
-* **Más Allá de la Catalogación: Análisis Avanzado de Contenido:** Ir más allá de la catalogación tradicional hacia el análisis intensivo de contenido para la interpretación, la generación de hipótesis, la comparación de datos y la síntesis de conocimientos. Se hará hincapié en la generación de espacios para la creación de conocimiento y la transmisión de narrativas.
-* **Obsolescencia y Fragmentación de Medios:** Examinar la rápida evolución histórica de los formatos de medios y los desafíos planteados por la fragmentación de medios físicos y digitales. Los estudios de caso se basarán en recursos como el Museo de Medios Obsoletos y VIAA (Instituto Flamenco de Archivística).
-* **Flujos de Trabajo y Estándares de Preservación Digital:** Explorar los sistemas de información de archivo abierto (OAIS), los estándares de metadatos (Dublin Core, normas ISO, estándares W3C: SKOS, RDF, OWL) y las mejores prácticas para el inventario, la indexación y la creación de metadatos.
-* **IA y Aprendizaje Automático para el Análisis Audiovisual:** Centrarse en las aplicaciones prácticas de la IA en tareas tales como:
-    * Transcripción y reconocimiento de voz.
-    * Reconocimiento facial, de objetos y de logotipos.
-    * Descripción automática de imágenes y secuencias.
-    * Procesamiento del lenguaje natural y análisis semántico.
-    * Automatización de metadatos.
-    * Análisis de sentimiento.
-* **Casos de Estudio: Navegando por los Desafíos de Archivo del Mundo Real:**
-    * Esta sección profundizará en las aplicaciones prácticas de la investigación en humanidades digitales a través del análisis en profundidad de estudios de caso de instituciones prominentes. Examinaremos los enfoques adoptados por la BBC, RTVE, el British Film Institute (BFI), la Biblioteca Marx Memorial y el International Brigades Memorial Trust. Estos estudios destacarán los diversos desafíos encontrados en la archivística audiovisual, desde la gestión de medios obsoletos hasta la implementación de análisis avanzados impulsados por IA, y las soluciones innovadoras desarrolladas para abordarlos.
-    * Además, realizaremos exploraciones detalladas de los siguientes proyectos:
-        * [`https://github.com/josev2046/Preserving-Black-Audiovisual-Histories`](https://github.com/josev2046/Preserving-Black-Audiovisual-Histories): Este repositorio proporciona un examen crítico de los métodos y las consideraciones éticas involucradas en la preservación y la accesibilidad de las historias audiovisuales racializadas. Analizaremos las estrategias empleadas para abordar los sesgos sistémicos y garantizar una representación equitativa.
-        * [`https://github.com/josev2046/Audiovisual-Social-Memory-Archive`](https://github.com/josev2046/Audiovisual-Social-Memory-Archive): Este proyecto ofrece información valiosa sobre la creación y gestión de archivos de memoria social audiovisual. Estudiaremos las técnicas utilizadas para capturar, organizar y difundir contenido generado por la comunidad, centrándonos en el papel de los archivos en la preservación de la memoria colectiva.
-        * [`https://github.com/josev2046/Watson-Media-Enrichment-at-the-BBC-Archive`](https://github.com/josev2046/Watson-Media-Enrichment-at-the-BBC-Archive): Este repositorio demuestra la aplicación práctica de las herramientas de IBM Watson Media Enrichment dentro del archivo de la BBC. Diseccionaremos los flujos de trabajo y los algoritmos utilizados para la generación automatizada de metadatos, el análisis de contenido y las capacidades de búsqueda mejoradas.
-    * Estos estudios de caso servirán como ejemplos prácticos de los conceptos teóricos discutidos a lo largo del curso, permitiendo a los participantes obtener una comprensión más profunda de las complejidades y posibilidades dentro del campo de la investigación en humanidades digitales en la archivística audiovisual.
-* **Consideraciones Éticas en la IA:** Abordar las implicaciones éticas del uso de la IA en la práctica archivística.
+- **Gestión de Contenido Audiovisual: Antes y Después de la Digitalización:** Examinaremos la transformación de la gestión de contenido audiovisual, centrándonos en el almacenamiento, el acceso y el desarrollo de herramientas para el análisis de contenido.
+- **Fundamentos de la Digitalización:** Exploración de los objetivos principales de la digitalización:
+  - **Almacenamiento:** Abordar los desafíos de preservar colecciones vastas y crecientes permitiendo un almacenamiento digital eficiente.
+  - **Preservación:** Aprovechar las tecnologías digitales para proteger los medios vulnerables y obsoletos.
+  - **Acceso:** Mejorar la accesibilidad a través de plataformas digitales, facilitando el acceso simultáneo para diversos grupos de usuarios.
+- **Más Allá de la Catalogación: Análisis Avanzado de Contenido:** Ir más allá de la catalogación tradicional hacia el análisis intensivo de contenido para la interpretación, la generación de hipótesis, la comparación de datos y la síntesis de conocimientos. Se hará hincapié en la generación de espacios para la creación de conocimiento y la transmisión de narrativas.
+- **Obsolescencia y Fragmentación de Medios:** Examinar la rápida evolución histórica de los formatos de medios y los desafíos planteados por la fragmentación de medios físicos y digitales. Los estudios de caso se basarán en recursos como el Museo de Medios Obsoletos y VIAA (Instituto Flamenco de Archivística).
+- **Flujos de Trabajo y Estándares de Preservación Digital:** Explorar los sistemas de información de archivo abierto (OAIS), los estándares de metadatos (Dublin Core, normas ISO, estándares W3C: SKOS, RDF, OWL) y las mejores prácticas para el inventario, la indexación y la creación de metadatos.
+- **IA y Aprendizaje Automático para el Análisis Audiovisual:** Centrarse en las aplicaciones prácticas de la IA en tareas tales como:
+  - Transcripción y reconocimiento de voz.
+  - Reconocimiento facial, de objetos y de logotipos.
+  - Descripción automática de imágenes y secuencias.
+  - Procesamiento del lenguaje natural y análisis semántico.
+  - Automatización de metadatos.
+  - Análisis de sentimiento.
+- **Casos de Estudio: Navegando por los Desafíos de Archivo del Mundo Real:**
+  - Esta sección profundizará en las aplicaciones prácticas de la investigación en humanidades digitales a través del análisis en profundidad de estudios de caso de instituciones prominentes. Examinaremos los enfoques adoptados por la BBC, RTVE, el British Film Institute (BFI), la Biblioteca Marx Memorial y el International Brigades Memorial Trust. Estos estudios destacarán los diversos desafíos encontrados en la archivística audiovisual, desde la gestión de medios obsoletos hasta la implementación de análisis avanzados impulsados por IA, y las soluciones innovadoras desarrolladas para abordarlos.
+  - Además, realizaremos exploraciones detalladas de los siguientes proyectos:
+    - [`https://github.com/josev2046/Preserving-Black-Audiovisual-Histories`](https://github.com/josev2046/Preserving-Black-Audiovisual-Histories): Este repositorio proporciona un examen crítico de los métodos y las consideraciones éticas involucradas en la preservación y la accesibilidad de las historias audiovisuales racializadas. Analizaremos las estrategias empleadas para abordar los sesgos sistémicos y garantizar una representación equitativa.
+    - [`https://github.com/josev2046/Audiovisual-Social-Memory-Archive`](https://github.com/josev2046/Audiovisual-Social-Memory-Archive): Este proyecto ofrece información valiosa sobre la creación y gestión de archivos de memoria social audiovisual. Estudiaremos las técnicas utilizadas para capturar, organizar y difundir contenido generado por la comunidad, centrándonos en el papel de los archivos en la preservación de la memoria colectiva.
+    - [`https://github.com/josev2046/Watson-Media-Enrichment-at-the-BBC-Archive`](https://github.com/josev2046/Watson-Media-Enrichment-at-the-BBC-Archive): Este repositorio demuestra la aplicación práctica de las herramientas de IBM Watson Media Enrichment dentro del archivo de la BBC. Diseccionaremos los flujos de trabajo y los algoritmos utilizados para la generación automatizada de metadatos, el análisis de contenido y las capacidades de búsqueda mejoradas.
+  - Estos estudios de caso servirán como ejemplos prácticos de los conceptos teóricos discutidos a lo largo del curso, permitiendo a los participantes obtener una comprensión más profunda de las complejidades y posibilidades dentro del campo de la investigación en humanidades digitales en la archivística audiovisual.
+- **Consideraciones Éticas en la IA:** Abordar las implicaciones éticas del uso de la IA en la práctica archivística.
 
 ### Objetivos de Aprendizaje
 
 Al finalizar este módulo, los estudiantes podrán:
 
-* Comprender el papel cambiante del archivero en la era digital.
-* Aplicar los principios de digitalización para un almacenamiento, preservación y acceso eficaces.
-* Utilizar técnicas avanzadas de análisis de contenido para materiales audiovisuales.
-* Evaluar y abordar los problemas relacionados con la obsolescencia y la fragmentación de los medios.
-* Implementar estándares de metadatos y mejores prácticas.
-* Aplicar herramientas de IA y aprendizaje automático para el análisis audiovisual.
-* Evaluar críticamente las implicaciones éticas de la archivística digital y las aplicaciones de la IA.
+- Comprender el papel cambiante del archivero en la era digital.
+- Aplicar los principios de digitalización para un almacenamiento, preservación y acceso eficaces.
+- Utilizar técnicas avanzadas de análisis de contenido para materiales audiovisuales.
+- Evaluar y abordar los problemas relacionados con la obsolescencia y la fragmentación de los medios.
+- Implementar estándares de metadatos y mejores prácticas.
+- Aplicar herramientas de IA y aprendizaje automático para el análisis audiovisual.
+- Evaluar críticamente las implicaciones éticas de la archivística digital y las aplicaciones de la IA.
 
 Este módulo tiene como objetivo capacitar a los participantes para contribuir a la preservación y accesibilidad de nuestro patrimonio cultural frente al rápido cambio tecnológico.
 
---
+### Bibliografía y Recursos
+
+#### Monografías y Guías Técnicas
+- **Jones, J., & Jancovic, M.** *The Future of Memory: A History of Lossless Video Format Standards* (estándares como JPEG 2000, FFV1, MXF y Matroska).
+- **Owens, T.** [*The Theory and Craft of Digital Preservation*](https://trevorowens.org/writings/theory-and-craft-of-digital-preservation/). Johns Hopkins University Press.
+- **Editorial NEREA.** [*Conservación de documentos analógicos y digitales*](https://eureka.upo.es/discovery/fulldisplay?docid=alma991001977868804989&context=L&vid=34CBUA_UPO:VU1&lang=es&search_scope=MyInst_and_CI&adaptor=Local%20Search%20Engine&tab=Everything&query=any,contains,conservacion%20de%20documentos%20analogicos&mode=basic) (Catálogo Biblioteca Universidad Pablo de Olavide).
+- **MEMORIAV.** [*Digital Archiving of Film and Video: Principles and Guidance*](https://memoriav.ch/wp-content/uploads/2019/11/DAFV_1.2_EN.pdf) (Versión 1.2, noviembre de 2019).
+- **IASA (International Association of Sound and Audiovisual Archives).** [*Repositorio de publicaciones técnicas y especiales de IASA*](https://www.iasa-web.org/iasa-special-and-technical-publications) (incluyendo *IASA-TC 04: Guidelines on the Production and Preservation of Digital Audio Objects* e *IASA-TC 06: Guidelines for the Preservation of Video Recordings*).
+- **UNESCO / PERSIST.** [*The UNESCO/PERSIST Guidelines for the Selection of Digital Heritage for Long-Term Preservation*](https://unesdoc.unesco.org/ark:/48223/pf0000244280).
+- **Consultative Committee for Space Data Systems (CCSDS).** [*Reference Model for an Open Archival Information System (OAIS)*](https://public.ccsds.org/pubs/650x0m2.pdf) (ISO 14721).
+
+#### Recursos de Digitalización y Preservación Digital
+- **Digital Preservation Coalition (DPC):**
+  - [*Digital Preservation Handbook — Implementing Digital Preservation*](https://www.dpconline.org/digipres/implement-digipres)
+  - [*The Bit List: The Global List of Endangered Digital Species*](https://www.dpconline.org/digipres/champion-digital-preservation/bit-list)
+- **FADGI (Federal Agencies Digital Guidelines Initiative):** [*Guidelines for Digitizing Archival Materials*](https://www.digitizationguidelines.gov/)
+- **Museum of Obsolete Media:** [*Catálogo de formatos físicos y audiovisuales obsoletos*](https://obsoletemedia.org/)
+
+#### Conferencias y Comunidades Internacionales
+- **FIAT/IFTA World Conference:** [Conferencia Mundial de la Federación Internacional de Archivos de Televisión](https://fiatifta.org/world-conference/)
+- **No Time To Wait (MediaArea):** [Simposio sobre estándares abiertos y preservación audiovisual](https://mediaarea.net/NoTimeToWait9)
+- **Experimental Archives Conference:** [Conferencia sobre Archivos Experimentales](https://arttvfilm.wordpress.com/2025/04/13/experimental-archives-conference-call-for-papers/)
+- **iPRES:** [International Conference on Digital Preservation](https://ipres-conference.org/)
+
+---
 
 ### Case Studies for Digital Humanities Research (Course 2024-25)
 
@@ -99,8 +118,6 @@ Archivists play a vital role in connecting communities with their history. This 
 
 The 21st century demands a fundamental reimagining of the archivist's role. We must move beyond traditional notions of preservation and embrace a more dynamic and engaged approach. This entails navigating the complexities of digital ephemerality, adopting a critical approach to information, and fostering collaborative partnerships with communities. By embracing these challenges, archivists play a crucial role in safeguarding our collective memory, ensuring that future generations have access to a comprehensive and accurate understanding of the past. The archivist is no longer a passive guardian, but an active participant in the construction of historical truth.
 
-### Case Studies for Digital Humanities Research (Course 2024-25)
-
 ### Course Description & Rationale
 
 This course delves into the critical challenges and opportunities presented by digital humanities research, particularly within the realm of audiovisual archiving and content management. Drawing upon my extensive experience as a documentalist and IBM architect specialising in digitisation, preservation, and exploitation of audiovisual archives (including notable projects with the BBC historical archive), we will explore the evolving landscape of archival practice.
@@ -113,47 +130,69 @@ A core premise of this course is the urgent need to implement robust processes f
 
 This course will cover the following key areas:
 
-* **Audiovisual Content Management: Before and After Digitisation:** We will examine the transformation of audiovisual content management, focusing on storage, access, and the development of tools for content analysis.
-* **Digitisation Fundamentals:** Exploration of the core objectives of digitisation:
-    * **Storage:** Addressing the challenges of preserving vast and growing collections by enabling efficient digital storage.
-    * **Preservation:** Leveraging digital technologies to protect vulnerable and obsolete media.
-    * **Access:** Enhancing accessibility through digital platforms, facilitating simultaneous access for diverse user groups.
-* **Beyond Cataloguing: Advanced Content Analysis:** Moving beyond traditional cataloguing towards intensive content analysis for interpretation, hypothesis generation, data comparison, and knowledge synthesis. Emphasis will be placed on generating spaces for knowledge creation and narrative transmission.
-* **Obsolescence and Media Fragmentation:** Examining the rapid historical evolution of media formats and the challenges posed by physical and digital media fragmentation. Case studies will draw upon resources such as the Museum of Obsolete Media and VIAA (Flemish Institute for Archiving).
-* **Digital Preservation Workflows and Standards:** Exploring open archival information systems (OAIS), metadata standards (Dublin Core, ISO norms, W3C standards: SKOS, RDF, OWL), and best practices for inventory, indexing, and metadata creation.
-* **AI and Machine Learning for Audiovisual Analysis:** Focusing on practical applications of AI in tasks such as:
-    * Transcription and speech recognition.
-    * Facial, object, and logo recognition.
-    * Automated image and sequence description.
-    * Natural language processing and semantic analysis.
-    * Metadata automation.
-    * Sentiment analysis.
+- **Audiovisual Content Management: Before and After Digitisation:** We will examine the transformation of audiovisual content management, focusing on storage, access, and the development of tools for content analysis.
+- **Digitisation Fundamentals:** Exploration of the core objectives of digitisation:
+  - **Storage:** Addressing the challenges of preserving vast and growing collections by enabling efficient digital storage.
+  - **Preservation:** Leveraging digital technologies to protect vulnerable and obsolete media.
+  - **Access:** Enhancing accessibility through digital platforms, facilitating simultaneous access for diverse user groups.
+- **Beyond Cataloguing: Advanced Content Analysis:** Moving beyond traditional cataloguing towards intensive content analysis for interpretation, hypothesis generation, data comparison, and knowledge synthesis. Emphasis will be placed on generating spaces for knowledge creation and narrative transmission.
+- **Obsolescence and Media Fragmentation:** Examining the rapid historical evolution of media formats and the challenges posed by physical and digital media fragmentation. Case studies will draw upon resources such as the Museum of Obsolete Media and VIAA (Flemish Institute for Archiving).
+- **Digital Preservation Workflows and Standards:** Exploring open archival information systems (OAIS), metadata standards (Dublin Core, ISO norms, W3C standards: SKOS, RDF, OWL), and best practices for inventory, indexing, and metadata creation.
+- **AI and Machine Learning for Audiovisual Analysis:** Focusing on practical applications of AI in tasks such as:
+  - Transcription and speech recognition.
+  - Facial, object, and logo recognition.
+  - Automated image and sequence description.
+  - Natural language processing and semantic analysis.
+  - Metadata automation.
+  - Sentiment analysis.
+
 ### Case Studies: Navigating Real-World Archival Challenges
 
-* This section will delve into practical applications of digital humanities research through in-depth analysis of case studies from prominent institutions. We will examine the approaches taken by the BBC, RTVE, the British Film Institute (BFI), the Marx Memorial Library, and the International Brigades Memorial Trust. These studies will highlight the diverse challenges encountered in audiovisual archiving, from managing obsolete media to implementing advanced AI-driven analysis, and the innovative solutions developed to address them.
+- This section will delve into practical applications of digital humanities research through in-depth analysis of case studies from prominent institutions. We will examine the approaches taken by the BBC, RTVE, the British Film Institute (BFI), the Marx Memorial Library, and the International Brigades Memorial Trust. These studies will highlight the diverse challenges encountered in audiovisual archiving, from managing obsolete media to implementing advanced AI-driven analysis, and the innovative solutions developed to address them.
 
-* Additionally, we will conduct detailed explorations of the following projects:
+- Additionally, we will conduct detailed explorations of the following projects:
+  - [`https://github.com/josev2046/Preserving-Black-Audiovisual-Histories`](https://github.com/josev2046/Preserving-Black-Audiovisual-Histories): This repository provides a critical examination of the methods and ethical considerations involved in preserving and making accessible Black audiovisual histories. We will analyse the strategies employed to address systemic biases and ensure equitable representation.
+  - [`https://github.com/josev2046/Audiovisual-Social-Memory-Archive`](https://github.com/josev2046/Audiovisual-Social-Memory-Archive): This project offers valuable insights into the creation and management of audiovisual social memory archives. We will study the techniques used to capture, organise, and disseminate community-generated content, focusing on the role of archives in preserving collective memory.
+  - [`https://github.com/josev2046/Watson-Media-Enrichment-at-the-BBC-Archive`](https://github.com/josev2046/Watson-Media-Enrichment-at-the-BBC-Archive): This repository demonstrates the practical application of IBM Watson Media Enrichment tools within the BBC Archive. We will dissect the workflows and algorithms used for automated metadata generation, content analysis, and enhanced search capabilities.
 
-    * [`https://github.com/josev2046/Preserving-Black-Audiovisual-Histories`](https://github.com/josev2046/Preserving-Black-Audiovisual-Histories): This repository provides a critical examination of the methods and ethical considerations involved in preserving and making accessible Black audiovisual histories. We will analyse the strategies employed to address systemic biases and ensure equitable representation.
+- These case studies will serve as practical examples of the theoretical concepts discussed throughout the course, allowing participants to gain a deeper understanding of the complexities and possibilities within the field of digital humanities research in audiovisual archiving.
 
-    * [`https://github.com/josev2046/Audiovisual-Social-Memory-Archive`](https://github.com/josev2046/Audiovisual-Social-Memory-Archive): This project offers valuable insights into the creation and management of audiovisual social memory archives. We will study the techniques used to capture, organise, and disseminate community-generated content, focusing on the role of archives in preserving collective memory.
-
-    * [`https://github.com/josev2046/Watson-Media-Enrichment-at-the-BBC-Archive`](https://github.com/josev2046/Watson-Media-Enrichment-at-the-BBC-Archive): This repository demonstrates the practical application of IBM Watson Media Enrichment tools within the BBC Archive. We will dissect the workflows and algorithms used for automated metadata generation, content analysis, and enhanced search capabilities.
-
-* These case studies will serve as practical examples of the theoretical concepts discussed throughout the course, allowing participants to gain a deeper understanding of the complexities and possibilities within the field of digital humanities research in audiovisual archiving.
-
-* **Ethical Considerations in AI:** Addressing the ethical implications of using AI in archival practice.
+- **Ethical Considerations in AI:** Addressing the ethical implications of using AI in archival practice.
 
 ### Learning Objectives
 
 Upon completion of this course, participants will be able to:
 
-* Understand the evolving role of the archivist in the digital age.
-* Apply digitisation principles for effective storage, preservation, and access.
-* Utilise advanced content analysis techniques for audiovisual materials.
-* Evaluate and address issues related to media obsolescence and fragmentation.
-* Implement metadata standards and best practices.
-* Apply AI and machine learning tools for audiovisual analysis.
-* Critically assess the ethical implications of digital archiving and AI applications.
+- Understand the evolving role of the archivist in the digital age.
+- Apply digitisation principles for effective storage, preservation, and access.
+- Utilise advanced content analysis techniques for audiovisual materials.
+- Evaluate and address issues related to media obsolescence and fragmentation.
+- Implement metadata standards and best practices.
+- Apply AI and machine learning tools for audiovisual analysis.
+- Critically assess the ethical implications of digital archiving and AI applications.
 
 This course aims to empower participants to contribute to the preservation and accessibility of our cultural heritage in the face of rapid technological change.
+
+### Bibliography & Resources
+
+#### Monographs & Technical Guides
+- **Jones, J., & Jancovic, M.** *The Future of Memory: A History of Lossless Video Format Standards* (covering standards such as JPEG 2000, FFV1, MXF, and Matroska).
+- **Owens, T.** [*The Theory and Craft of Digital Preservation*](https://trevorowens.org/writings/theory-and-craft-of-digital-preservation/). Johns Hopkins University Press.
+- **NEREA.** [*Conservación de documentos analógicos y digitales*](https://eureka.upo.es/discovery/fulldisplay?docid=alma991001977868804989&context=L&vid=34CBUA_UPO:VU1&lang=es&search_scope=MyInst_and_CI&adaptor=Local%20Search%20Engine&tab=Everything&query=any,contains,conservacion%20de%20documentos%20analogicos&mode=basic) (Universidad Pablo de Olavide Library Catalogue).
+- **MEMORIAV.** [*Digital Archiving of Film and Video: Principles and Guidance*](https://memoriav.ch/wp-content/uploads/2019/11/DAFV_1.2_EN.pdf) (Version 1.2, November 2019).
+- **IASA (International Association of Sound and Audiovisual Archives).** [*IASA Special and Technical Publications Repository*](https://www.iasa-web.org/iasa-special-and-technical-publications) (including *IASA-TC 04: Guidelines on the Production and Preservation of Digital Audio Objects* and *IASA-TC 06: Guidelines for the Preservation of Video Recordings*).
+- **UNESCO / PERSIST.** [*The UNESCO/PERSIST Guidelines for the Selection of Digital Heritage for Long-Term Preservation*](https://unesdoc.unesco.org/ark:/48223/pf0000244280).
+- **Consultative Committee for Space Data Systems (CCSDS).** [*Reference Model for an Open Archival Information System (OAIS)*](https://public.ccsds.org/pubs/650x0m2.pdf) (ISO 14721).
+
+#### Digitisation & Digital Preservation Resources
+- **Digital Preservation Coalition (DPC):**
+  - [*Digital Preservation Handbook — Implementing Digital Preservation*](https://www.dpconline.org/digipres/implement-digipres)
+  - [*The Bit List: The Global List of Endangered Digital Species*](https://www.dpconline.org/digipres/champion-digital-preservation/bit-list)
+- **FADGI (Federal Agencies Digital Guidelines Initiative):** [*Guidelines for Digitizing Archival Materials*](https://www.digitizationguidelines.gov/)
+- **Museum of Obsolete Media:** [*Catalogue of Obsolete Physical and Audiovisual Formats*](https://obsoletemedia.org/)
+
+#### Conferences & International Communities
+- **FIAT/IFTA World Conference:** [International Federation of Television Archives World Conference](https://fiatifta.org/world-conference/)
+- **No Time To Wait (MediaArea):** [Symposium on Open Standards and Audiovisual Preservation](https://mediaarea.net/NoTimeToWait9)
+- **Experimental Archives Conference:** [Experimental Archives Conference](https://arttvfilm.wordpress.com/2025/04/13/experimental-archives-conference-call-for-papers/)
+- **iPRES:** [International Conference on Digital Preservation](https://ipres-conference.org/)
