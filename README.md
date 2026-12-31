@@ -3,8 +3,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15056760.svg)](https://doi.org/10.5281/zenodo.15056760)
 ![Ediciones / Editions](https://img.shields.io/badge/Ediciones_%2F_Editions-2024--25_%7C_2025--26_%7C_2026--27-blue)
 
-> **Nota sobre ediciones / Note on editions:** Este repositorio recoge el marco teórico, los casos de estudio y la bibliografía base del módulo, impartido y actualizado anualmente desde el curso **2024–25** (incluyendo las ediciones **2025–26** y **2026–27**).  
-> *This repository provides the baseline theoretical framework, case studies, and core bibliography for the module, taught and updated annually since the **2024–25** academic year (including the **2025–26** and **2026–27** editions).*
+> **Nota sobre ediciones / Note on editions:** Este repositorio recoge el marco teórico, los casos de estudio y la bibliografía base del módulo, impartido y actualizado anualmente desde el curso **2016–17** (incluyendo las ediciones **2025–26** y **2026–27**).  
+> *This repository provides the baseline theoretical framework, case studies, and core bibliography for the module, taught and updated annually since the **2016–17** academic year (including the **2025–26** and **2026–27** editions).*
 
 https://github.com/user-attachments/assets/abaf9b58-cf04-43e1-97af-d730ed34bb4a
 
